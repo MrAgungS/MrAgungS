@@ -4,7 +4,7 @@ Enjoys building things and figuring stuff out. Focused on the backend, but not i
 working with **Node.js** and slowly picking up **Rust**.
 Outside of coding, just like a normal person.
 
-## 🛠 Tech Stack
+## Tech Stack
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
