@@ -1,8 +1,7 @@
-# Hi, I'm Agung 
+# Hi, I'm Agung
 
-Enjoys building things and figuring stuff out. Focused on the backend, but not ignoring the frontend,
-working with **Node.js** and slowly picking up **Rust**.
-Outside of coding, just like a normal person.
+Backend-focused developer working with **Node.js**, currently picking up **Rust**.
+I also work on the frontend when needed — not my main focus, but not avoided either.
 
 ## Tech Stack
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
